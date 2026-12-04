@@ -1,0 +1,12 @@
+{
+  "n_params": 627009,
+  "vocab_size": 65,
+  "block_size": 128,
+  "iters": 2000,
+  "train_minutes": 7.5,
+  "final_train_loss": 1.441,
+  "final_val_loss": 1.632,
+  "val_perplexity": 5.11,
+  "initial_loss": 4.367,
+  "sample_t08_topk20": "ROMEO:\nNo, catter her scents, follow they death.\n\nNurse:\nWe shall the many news.\n\nGLOUCESTER:\nHence sad in the tree too fight: and oneeck,\nWe day stre and a long hangry will of the wearth:\nOne oppieral on of when you do plack, are treesent throof.\nDid a this is awsin, some an that pleast.\n\nDUKE VINCENTIO:"
+}
